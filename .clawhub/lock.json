@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "skills": {
+    "blogwatcher": {
+      "version": "1.0.0",
+      "installedAt": 1772995983288
+    },
+    "blucli": {
+      "version": "1.0.0",
+      "installedAt": 1772995986587
+    },
+    "camsnap": {
+      "version": "1.0.0",
+      "installedAt": 1772995992556
+    },
+    "eightctl": {
+      "version": "1.0.0",
+      "installedAt": 1772996001461
+    },
+    "gemini": {
+      "version": "1.0.0",
+      "installedAt": 1772996044769
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1772996057059
+    },
+    "gifgrep": {
+      "version": "1.0.1",
+      "installedAt": 1772996066061
+    },
+    "nano-banana-pro": {
+      "version": "1.0.1",
+      "installedAt": 1772996112227
+    },
+    "nano-pdf": {
+      "version": "1.0.0",
+      "installedAt": 1772996120781
+    },
+    "obsidian": {
+      "version": "1.0.0",
+      "installedAt": 1772996128045
+    },
+    "oracle": {
+      "version": "1.0.1",
+      "installedAt": 1772996168037
+    },
+    "1password": {
+      "version": "1.0.1",
+      "installedAt": 1772996246229
+    },
+    "goplaces": {
+      "version": "1.0.0",
+      "installedAt": 1772996341191
+    },
+    "himalaya": {
+      "version": "1.0.0",
+      "installedAt": 1772996359721
+    },
+    "mcporter": {
+      "version": "1.0.0",
+      "installedAt": 1772996374610
+    },
+    "sonoscli": {
+      "version": "1.0.0",
+      "installedAt": 1772996539864
+    },
+    "xurl": {
+      "version": "1.0.0",
+      "installedAt": 1772996599509
+    },
+    "ordercli": {
+      "version": "1.0.0",
+      "installedAt": 1772997484385
+    },
+    "sag": {
+      "version": "1.0.0",
+      "installedAt": 1772997499060
+    },
+    "browser": {
+      "version": "1.0.0",
+      "installedAt": 1772997571367
+    },
+    "openai-whisper": {
+      "version": "1.0.0",
+      "installedAt": 1773042904462
+    }
+  }
+}

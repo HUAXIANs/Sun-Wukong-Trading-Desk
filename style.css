@@ -1,0 +1,11 @@
+body {
+    background-color: #1c1917; /* stone-900 */
+    color: #e7e5e4; /* stone-200 */
+}
+#app {
+    animation: fadeIn 3s ease-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
